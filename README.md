@@ -1,5 +1,5 @@
 💫 Hi 👋, I'm Zeeshan Ali
-A Software Engineering 
+A Software Engineer
 
 
 ## 🌐 Socials:
